@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FB4A56F5-76D1-4F49-ABA0-8D29ED1EC855}|BusNavigation.Server\\BusNavigation.Server.csproj|c:\\users\\root\\desktop\\it\\networks\\bus navigation\\busnavigation\\busnavigation.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB4A56F5-76D1-4F49-ABA0-8D29ED1EC855}|BusNavigation.Server\\BusNavigation.Server.csproj|solutionrelative:busnavigation.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A13207D5-7F11-4A72-A0EC-8F6662AD8632}|BusNavigation.Client\\BusNavigation.Client.csproj|c:\\users\\root\\desktop\\it\\networks\\bus navigation\\busnavigation\\busnavigation.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A13207D5-7F11-4A72-A0EC-8F6662AD8632}|BusNavigation.Client\\BusNavigation.Client.csproj|solutionrelative:busnavigation.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8CB4813-7975-419D-BFC8-7B6C88077D06}|BusNavigation.Contracts\\BusNavigation.Contracts.csproj|c:\\users\\root\\desktop\\it\\networks\\bus navigation\\busnavigation\\busnavigation.contracts\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8CB4813-7975-419D-BFC8-7B6C88077D06}|BusNavigation.Contracts\\BusNavigation.Contracts.csproj|solutionrelative:busnavigation.contracts\\models\\bus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8CB4813-7975-419D-BFC8-7B6C88077D06}|BusNavigation.Contracts\\BusNavigation.Contracts.csproj|c:\\users\\root\\desktop\\it\\networks\\bus navigation\\busnavigation\\busnavigation.contracts\\models\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8CB4813-7975-419D-BFC8-7B6C88077D06}|BusNavigation.Contracts\\BusNavigation.Contracts.csproj|solutionrelative:busnavigation.contracts\\models\\point.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Point.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Contracts\\Models\\Point.cs",
+              "RelativeDocumentMoniker": "BusNavigation.Contracts\\Models\\Point.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Contracts\\Models\\Point.cs",
+              "RelativeToolTip": "BusNavigation.Contracts\\Models\\Point.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T17:50:50.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Server\\Program.cs",
+              "RelativeDocumentMoniker": "BusNavigation.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Server\\Program.cs",
+              "RelativeToolTip": "BusNavigation.Server\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T17:44:10.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bus.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Contracts\\Models\\Bus.cs",
+              "RelativeDocumentMoniker": "BusNavigation.Contracts\\Models\\Bus.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Contracts\\Models\\Bus.cs",
+              "RelativeToolTip": "BusNavigation.Contracts\\Models\\Bus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T17:36:24.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Client\\Program.cs",
+              "RelativeDocumentMoniker": "BusNavigation.Client\\Program.cs",
+              "ToolTip": "C:\\Users\\Root\\Desktop\\it\\Networks\\Bus Navigation\\BusNavigation\\BusNavigation.Client\\Program.cs",
+              "RelativeToolTip": "BusNavigation.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T17:34:47.925Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

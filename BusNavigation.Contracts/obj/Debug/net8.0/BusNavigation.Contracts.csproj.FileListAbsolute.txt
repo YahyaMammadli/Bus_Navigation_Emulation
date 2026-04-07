@@ -1,0 +1,15 @@
+C:\Users\mmmdl_ya10\Desktop\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mmmdl_ya10\Desktop\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.AssemblyInfoInputs.cache
+C:\Users\mmmdl_ya10\Desktop\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.AssemblyInfo.cs
+C:\Users\mmmdl_ya10\Desktop\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\bin\Debug\net8.0\BusNavigation.Contracts.deps.json
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\bin\Debug\net8.0\BusNavigation.Contracts.dll
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\bin\Debug\net8.0\BusNavigation.Contracts.pdb
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.AssemblyInfoInputs.cache
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.AssemblyInfo.cs
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.dll
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\refint\BusNavigation.Contracts.dll
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\BusNavigation.Contracts.pdb
+C:\Users\Root\Desktop\it\Networks\Bus Navigation\BusNavigation\BusNavigation.Contracts\obj\Debug\net8.0\ref\BusNavigation.Contracts.dll
